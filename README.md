@@ -1,28 +1,37 @@
 <div align="center">
 
-# Hi, I'm Ayush 👋
+# Ayush Chaudhari
 
-I enjoy building useful applications, learning new technologies, and improving my development skills.
+### Building practical software, one idea at a time.
+
+I enjoy turning problems into simple, useful applications through code.
 
 </div>
 
 ---
 
-## About Me
+## A Little About Me
 
-- Interested in full-stack development
-- Always learning and building projects
-- Enjoy working with APIs and databases
+- Full-stack developer focused on building real-world applications.
+- Interested in clean backend logic, APIs, and database design.
+- Currently developing **Gymora**, a gym management mobile application.
+- I learn by building, testing, and improving projects.
 
-## Tech Stack
+## Technologies I Work With
 
-**Frontend:** HTML, CSS, JavaScript, React, Tailwind CSS
+| Area | Technologies |
+| --- | --- |
+| **Frontend** | React, React Native, Expo, JavaScript, HTML, CSS, Tailwind CSS |
+| **Backend** | Node.js, Express.js, Python, Django |
+| **Databases** | MongoDB, MySQL |
+| **Tools** | Git, GitHub, VS Code, Postman |
 
-**Backend:** Node.js, Express.js, Python, Django
+## What I Enjoy Building
 
-**Database:** MongoDB, MySQL
-
-**Tools:** Git, GitHub, VS Code, Postman
+- Mobile and web applications
+- REST APIs and backend services
+- Database-driven systems
+- Practical tools that solve everyday problems
 
 ---
 
@@ -38,6 +47,6 @@ I enjoy building useful applications, learning new technologies, and improving m
 
 <div align="center">
 
-**Build · Learn · Improve**
+**Think clearly. Build simply. Keep improving.**
 
 </div>
