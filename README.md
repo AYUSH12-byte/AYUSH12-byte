@@ -14,7 +14,6 @@ I enjoy turning problems into simple, useful applications through code.
 
 - Full-stack developer focused on building real-world applications.
 - Interested in clean backend logic, APIs, and database design.
-- Currently developing **Gymora**, a gym management mobile application.
 - I learn by building, testing, and improving projects.
 
 ## Technologies I Work With
