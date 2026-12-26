@@ -35,6 +35,16 @@ I enjoy turning problems into simple, useful applications through code.
 
 ---
 
+## GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AYUSH12-byte&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+
+</div>
+
+---
+
 ## 🐍 Contribution Snake
 
 <div align="center">
