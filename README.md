@@ -14,10 +14,10 @@ I enjoy building useful applications, learning new technologies, and improving m
 
 ## About Me
 
-- 🎓 Studying BSc (Hons) Computing
-- 💻 Interested in full-stack development
-- 🌱 Always learning and building projects
-- 🔧 Enjoy working with APIs and databases
+- Studying BSc (Hons) Computing
+- Interested in full-stack development
+- Always learning and building projects
+- Enjoy working with APIs and databases
 
 ## Tech Stack
 
