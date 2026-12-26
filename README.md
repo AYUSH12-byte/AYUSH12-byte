@@ -2,7 +2,7 @@
 
 # Hi, I'm Ayush 👋
 
-**BSc (Hons) Computing Student | Full-Stack Developer**
+**BSc (Hons) Computing | Full-Stack Developer**
 
 I enjoy building useful applications, learning new technologies, and improving my development skills.
 
@@ -14,7 +14,6 @@ I enjoy building useful applications, learning new technologies, and improving m
 
 ## About Me
 
-- Studying BSc (Hons) Computing
 - Interested in full-stack development
 - Always learning and building projects
 - Enjoy working with APIs and databases
