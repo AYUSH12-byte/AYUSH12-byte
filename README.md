@@ -34,18 +34,6 @@ I enjoy turning problems into simple, useful applications through code.
 
 ---
 
-## GitHub Status
-
-<div align="center">
-
-<img src="assets/github-status.svg" alt="Python-generated GitHub status dashboard" width="100%" />
-
-</div>
-
-<p align="center">
-  <sub>Generated with Python and refreshed automatically every day.</sub>
-</p>
-
 ---
 
 ## 🐍 Contribution Snake
