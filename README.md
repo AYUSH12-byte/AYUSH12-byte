@@ -1,81 +1,36 @@
 <div align="center">
 
-**Full-Stack Developer**
+# Hi, I'm Ayush 👋
 
-Building clean, practical web applications and learning by turning ideas into working software.
+**BSc (Hons) Computing Student | Full-Stack Developer**
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=AYUSH12-byte&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views" />
-  <a href="https://github.com/AYUSH12-byte?tab=followers"><img src="https://img.shields.io/github/followers/AYUSH12-byte?style=for-the-badge&logo=github&label=Followers" alt="Followers" /></a>
-</p>
+I enjoy building useful applications, learning new technologies, and improving my development skills.
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=21&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=800&lines=Full-Stack+Web+Developer;React+%7C+Node.js+%7C+Express;Django+%7C+Python+%7C+MySQL;APIs+%7C+Databases+%7C+System+Design;Build+%E2%80%A2+Learn+%E2%80%A2+Improve" alt="Typing animation" />
+[GitHub](https://github.com/AYUSH12-byte) · [Portfolio](https://ayushchaudhari.com.np)
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-I'm a **BSc (Hons) Computing** student focused on full-stack development. I enjoy building systems that solve real problems, from authentication and REST APIs to database design and responsive interfaces.
+- 🎓 Studying BSc (Hons) Computing
+- 💻 Interested in full-stack development
+- 🌱 Always learning and building projects
+- 🔧 Enjoy working with APIs and databases
 
-- 🎓 BSc (Hons) Computing student
-- 💻 Focused on full-stack web development
-- ⚛️ Building with React and modern frontend tools
-- ⚙️ Developing REST APIs with Node.js, Express, Django
-- 🗄️ Working with MongoDB and MySQL
-- 🔐 Interested in authentication, authorization and secure APIs
-- 🧠 Continuously improving software architecture and problem-solving skills
+## Tech Stack
 
----
+**Frontend:** HTML, CSS, JavaScript, React, Tailwind CSS
 
-## ⚡ Tech Stack
+**Backend:** Node.js, Express.js, Python, Django
 
-<div align="center">
+**Database:** MongoDB, MySQL
 
-### Frontend
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react,vite,tailwind,bootstrap" alt="Frontend stack" />
-
-### Backend & Database
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,python,django,mongodb,mysql" alt="Backend and database stack" />
-
-### Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm" alt="Development tools" />
-
-</div>
+**Tools:** Git, GitHub, VS Code, Postman
 
 ---
 
-## 🧩 What I Work With
-
-```text
-Frontend        → React, JavaScript, Vite, Tailwind CSS
-Backend         → Node.js, Express, Django, REST APIs
-Database        → MongoDB, MySQL
-Authentication  → JWT, Role-Based Access Control
-Development     → Git, GitHub, Postman, VS Code
-Architecture    → MVC, REST, API Integration, Database Design
-```
-
----
-
-## 🎯 Current Focus
-
-> Building stronger full-stack applications with better architecture, cleaner APIs, reliable databases, and polished user experiences.
-
-**Learning & Improving**
-
-- 🚀 Advanced React & frontend architecture
-- ⚙️ Django & Python backend development
-- 🗄️ Database design and optimization
-- 🔐 Secure authentication and authorization
-- 🧱 REST API architecture and system design
-- 🔄 Git workflows and professional development practices
-
----
 ## 🐍 Contribution Snake
 
 <div align="center">
@@ -86,10 +41,8 @@ Architecture    → MVC, REST, API Integration, Database Design
 
 ---
 
-## 🤝 Let's Connect
-
 <div align="center">
 
-### `Build. Learn. Improve. Repeat.`
+**Build · Learn · Improve**
 
 </div>
