@@ -2,8 +2,6 @@
 
 # Hi, I'm Ayush 👋
 
-**BSc (Hons) Computing | Full-Stack Developer**
-
 I enjoy building useful applications, learning new technologies, and improving my development skills.
 
 [GitHub](https://github.com/AYUSH12-byte) · [Portfolio](https://ayushchaudhari.com.np)
