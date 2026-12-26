@@ -35,13 +35,17 @@ I enjoy turning problems into simple, useful applications through code.
 
 ---
 
-## GitHub Stats
+## GitHub Status
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AYUSH12-byte&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+<img src="assets/github-status.svg" alt="Python-generated GitHub status dashboard" width="100%" />
 
 </div>
+
+<p align="center">
+  <sub>Generated with Python and refreshed automatically every day.</sub>
+</p>
 
 ---
 
